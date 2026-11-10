@@ -43,6 +43,7 @@ Use other column lengths, colours, or a custom keymap if you prefer:
                 ctermbg = "red",         -- Set terminal background color to red
                 guibg = "#ff0000",       -- Set GUI background color to red
                 keymap = "<leader>th",   -- Optional: set a toggle keymap
+                desc = "Toggle highlight overlength", -- Optional: keymap description
             })
         end,
     }
@@ -58,7 +59,8 @@ toggle mode: the same command turns highlighting on and off.
 
 COMMANDS: ~
 
-`:ToggleHiOverLength` — toggle the overlength highlighting.
+`:ToggleHiOverLength` — toggle the overlength highlighting for the current
+window.
 
 
 KEY MAPPINGS: ~
@@ -68,6 +70,8 @@ No keymap is set by default. Pass `keymap` in the setup options to bind one:
 >lua
     require("toggle-overlength").setup({ keymap = "<leader>th" })
 <
+The keymap gets the description `Toggle highlight overlength` (shown e.g. by
+which-key). Override it with the `desc` option.
 
 ==============================================================================
 4. Links                                        *toggle-overlength.nvim-links*

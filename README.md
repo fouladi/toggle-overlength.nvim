@@ -33,6 +33,7 @@ Custom column length, colours, and keymap:
             ctermbg = "red",         -- Set terminal background color to red
             guibg = "#ff0000",       -- Set GUI background color to red
             keymap = "<leader>th",   -- Optional: set a toggle keymap
+            desc = "Toggle highlight overlength", -- Optional: keymap description
         })
     end,
 }
@@ -54,3 +55,5 @@ No keymap is set by default. Pass `keymap` in the setup options to bind one:
 ```lua
 require("toggle-overlength").setup({ keymap = "<leader>th" })
 ```
+The keymap gets the description `Toggle highlight overlength` (shown e.g. by
+which-key). Override it with the `desc` option.
