@@ -82,7 +82,7 @@ function M.setup(opts)
         end,
     })
 
-    vim.api.nvim_create_user_command("ToggleHiOverLength", M.toggle, { nargs = 0, desc = config.desc })
+    vim.api.nvim_create_user_command("ToggleHiOverLength", M.toggle, { desc = config.desc })
 
     if config.keymap then
         vim.keymap.set("n", config.keymap, M.toggle, { silent = true, desc = config.desc })
