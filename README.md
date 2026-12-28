@@ -39,6 +39,29 @@ Custom column length, colours, and keymap:
 }
 ```
 
+## Several columns with own colours
+
+Use `columns` to highlight more than one column, each with its own colour.
+`:ToggleHiOverLength` toggles all of them at once. A colour that is left out
+falls back to the top-level `ctermbg` / `guibg`.
+
+```lua
+require("toggle-overlength").setup({
+    columns = {
+        { column = 80, guibg = "#3a3a00", ctermbg = "yellow" },
+        { column = 100, guibg = "#4a2a00", ctermbg = "brown" },
+        { column = 120, guibg = "#592929", ctermbg = "red" },
+    },
+})
+```
+
+Text beyond each column is highlighted in that column's colour. Where
+columns overlap, the largest column wins, so text beyond column 120 shows
+the colour of column 120. All columns appear in `colorcolumn`. When `columns`
+is set, `column_length` is not used. Without `columns` nothing changes.
+Each column must be a positive integer and may be listed only once;
+otherwise `setup()` raises an error.
+
 # Usage
 
 After setup, the `:ToggleHiOverLength` command is available. It works as
