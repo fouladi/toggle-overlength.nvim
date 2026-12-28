@@ -57,3 +57,11 @@ require("toggle-overlength").setup({ keymap = "<leader>th" })
 ```
 The keymap gets the description `Toggle highlight overlength` (shown e.g. by
 which-key). Override it with the `desc` option.
+
+# Development
+
+Run the tests (requires Neovim, no other dependencies):
+
+```sh
+make test
+```
