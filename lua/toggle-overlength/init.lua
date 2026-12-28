@@ -2,14 +2,14 @@ local M = {}
 
 ---@class ToggleOverlength.Column
 ---@field column integer Highlight text beyond this virtual column
----@field ctermbg? string Terminal background colour (default: top-level ctermbg)
----@field guibg? string GUI background colour (default: top-level guibg)
+---@field ctermbg? string Terminal background color (default: top-level ctermbg)
+---@field guibg? string GUI background color (default: top-level guibg)
 
 ---@class ToggleOverlength.Config
 ---@field column_length integer Highlight text beyond this virtual column
----@field ctermbg string Terminal background colour of the highlight
----@field guibg string GUI background colour of the highlight
----@field columns? ToggleOverlength.Column[] Several columns with own colours; replaces column_length
+---@field ctermbg string Terminal background color of the highlight
+---@field guibg string GUI background color of the highlight
+---@field columns? ToggleOverlength.Column[] Several columns with own colors; replaces column_length
 ---@field keymap? string Optional normal-mode keymap for the toggle
 ---@field desc string Description of the keymap and command (e.g. shown by which-key)
 local defaults = {

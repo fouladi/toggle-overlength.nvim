@@ -22,7 +22,7 @@ Default configuration with a column length of `120`:
 }
 ```
 
-Custom column length, colours, and keymap:
+Custom column length, colors, and keymap:
 
 ```lua
 {
@@ -39,10 +39,10 @@ Custom column length, colours, and keymap:
 }
 ```
 
-## Several columns with own colours
+## Several columns with own colors
 
-Use `columns` to highlight more than one column, each with its own colour.
-`:ToggleHiOverLength` toggles all of them at once. A colour that is left out
+Use `columns` to highlight more than one column, each with its own color.
+`:ToggleHiOverLength` toggles all of them at once. A color that is left out
 falls back to the top-level `ctermbg` / `guibg`.
 
 ```lua
@@ -55,9 +55,9 @@ require("toggle-overlength").setup({
 })
 ```
 
-Text beyond each column is highlighted in that column's colour. Where
+Text beyond each column is highlighted in that column's color. Where
 columns overlap, the largest column wins, so text beyond column 120 shows
-the colour of column 120. All columns appear in `colorcolumn`. When `columns`
+the color of column 120. All columns appear in `colorcolumn`. When `columns`
 is set, `column_length` is not used. Without `columns` nothing changes.
 Each column must be a positive integer and may be listed only once;
 otherwise `setup()` raises an error.
